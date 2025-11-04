@@ -1,5 +1,5 @@
 <p align="right">
-🌐 <a href="../ru/Быстрый-старт">Русский</a> | <strong>English</strong>
+🌐 <a href="Быстрый-старт">Русский</a> | <strong>English</strong>
 </p>
 
 # 🧩 Quick Start
