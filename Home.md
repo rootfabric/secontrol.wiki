@@ -1,8 +1,8 @@
-<p align="right">
+<div align="right">
 
 🌐 [Русский](ru/main) | **English**
 
-</p>
+</div>
 # 🚀 secontrol
 
 **secontrol** — Python library for controlling and automating grids in *Space Engineers*.
