@@ -1,5 +1,5 @@
 
-🌐 [Русский](ru/main) | **English**
+🌐 [Русский](ru-main.md) | **English**
 
 
 # 🚀 secontrol
@@ -14,7 +14,7 @@ It provides a simple API for:
 ---
 
 ### 🧩 Quick Start
-See: [Quick Start Guide →](en/Quick-Start)
+See: [Quick Start Guide →](en-Quick-Start)
 
 ---
 

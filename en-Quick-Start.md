@@ -36,4 +36,4 @@ telemetry = battery.telemetry
 battery.set_mode("auto")
 ```
 
-For more detailed information, see [API Description](../ApiDescription.md).
+For more detailed information, see [API Description](ApiDescription.md).
