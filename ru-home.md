@@ -1,4 +1,4 @@
-🌐 **Русский** | English(home)
+🌐 **Русский** | [English](home)
 
 # 🚀 secontrol
 

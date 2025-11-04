@@ -1,6 +1,4 @@
-
-🌐 [Русский](ru-home) | **English**
-
+🌐 [Russian](ru-home) | **English**
 
 # 🚀 secontrol
 
@@ -14,14 +12,12 @@ It provides a simple API for:
 ---
 
 ### 🧩 Quick Start
-See: [Quick Start Guide →](en-Quick-Start)
+See → [Quick Start](en-Quick-Start)
 
----
 
-### 🛠 Features
-- Unified API for server and local control
-- Works with Redis and FastAPI integration
-- Supports modular architecture (grids, devices, telemetry, commands)
+### 🛠 Main Idea
+See → [How it works](about)
+
 
 ---
 
