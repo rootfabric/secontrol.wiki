@@ -1,5 +1,5 @@
 <p align="right">
-🌐 <a href="ru/main.md">Русский</a> | <strong>English</strong>
+🌐 <a href="ru/main">Русский</a> | <strong>English</strong>
 </p>
 
 # 🚀 secontrol
@@ -14,7 +14,7 @@ It provides a simple API for:
 ---
 
 ### 🧩 Quick Start
-See: [Quick Start Guide →](en/Quick-Start.md)
+See: [Quick Start Guide →](en/Quick-Start)
 
 ---
 

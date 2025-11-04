@@ -1,5 +1,5 @@
 <p align="right">
-<strong>Русский</strong> | 🌐 <a href="../en/main.md">English</a>
+<strong>Русский</strong> | 🌐 <a href="../en/main">English</a>
 </p>
 
 # 🚀 secontrol
@@ -14,11 +14,11 @@
 ---
 
 ### 🧩 Быстрый старт
-См. → [Быстрый старт](ru/Quick-Start.md)
+См. → [Быстрый старт](ru/Quick-Start)
 
 
 ### 🛠 Основная идея
-См. → [Как это работает](ru/about.md)
+См. → [Как это работает](ru/about)
 
 
 ---
