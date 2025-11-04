@@ -1,6 +1,4 @@
-<p align="right">
-<strong>Русский</strong> | 🌐 <a href="../en/main">English</a>
-</p>
+🌐 **Русский** | English(home)
 
 # 🚀 secontrol
 

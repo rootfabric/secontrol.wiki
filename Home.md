@@ -1,5 +1,5 @@
 
-🌐 [Русский](ru-main.md) | **English**
+🌐 [Русский](ru-home) | **English**
 
 
 # 🚀 secontrol
