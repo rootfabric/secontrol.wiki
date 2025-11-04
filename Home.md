@@ -1,7 +1,8 @@
 <p align="right">
-🌐 <a href="ru/main">Русский</a> | <strong>English</strong>
-</p>
 
+🌐 [Русский](ru/main) | **English**
+
+</p>
 # 🚀 secontrol
 
 **secontrol** — Python library for controlling and automating grids in *Space Engineers*.
