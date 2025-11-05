@@ -32,3 +32,4 @@ print(", ".join((d.name or f"{d.device_type}:{d.device_id}") for d in grid.devic
 
 Готовые скрипты находятся в каталоге [`examples`](https://github.com/rootfabric/secontrol/tree/main/examples/examples_direct_connect). 
 
+
