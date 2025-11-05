@@ -11,15 +11,18 @@
 
 ---
 
-### 🧩 Быстрый старт
-См. → [Быстрый старт](ru-Quick-Start)
-
-
 ### 🛠 Основная идея
 См. → [Как это работает](ru-about)
 
 
+### 🧩 Быстрый старт
+См. → [Быстрый старт](ru-Quick-Start)
+
+
+
 ---
+
+![big_enginer](big_enginer.png)
 
 <p align="center">
 Создано с ❤️ <a href="https://github.com/rootfabric">rootfabric</a>
