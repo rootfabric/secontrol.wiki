@@ -4,7 +4,7 @@
 1. Подключиться на сервер игры, ищи по названию OutEnemy.
 2. Зайти в личный кабинет через Steam на странице https://www.outenemy.ru/se
 3. В личном кабинете запустить воркера и дождавшись запуска открыть его
-![step_profile](step_profile.png)
+![step_profile](step_profile_open.png)
 4. Создать программу
 ![step_worker](step_worker.png)
 5. Выбрать файл для запуска 01_lamp_blink.py
