@@ -11,3 +11,4 @@
 7. Run the code, Start button
 8. Check the logs in the Console to ensure the work has started
 9. Switch to the game, the lamps on the grid should blink
+
