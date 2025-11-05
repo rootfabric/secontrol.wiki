@@ -6,7 +6,7 @@
 ![step_profile](step_profile.png)
 4. Create a program
 ![step_worker](step_worker.png)
-5. Select the file to run lamp_blink.py
+5. Select the file to run 01_lamp_blink.py
 6. Select the grid to work with
 7. Run the code, Start button
 8. Check the logs in the Console to ensure the work has started
