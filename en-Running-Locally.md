@@ -1,11 +1,22 @@
 # Running code on your computer
 
+You will need the library to work:
+
 ```bash
 pip install secontrol
 ```
 
-## Quick Start
+### Environment variables
+Variables can be defined in the `.env` file in the root of the project or system.
+Variable values must be obtained in the personal account on the page https://www.outenemy.ru/se/
 
+| Variable         | Purpose                                               |
+| ---------------- | ----------------------------------------------------- |
+| `REDIS_USERNAME` | Username for authorization.                           |
+| `REDIS_PASSWORD` | Password for connection.                              |
+
+
+Quick code to check operation:
 ```python
 from secontrol.common import prepare_grid
 
@@ -16,16 +27,7 @@ print(", ".join((d.name or f"{d.device_type}:{d.device_id}") for d in grid.devic
 
 ```
 
-### Environment Variables
-
-| Variable          | Purpose                                                 |
-| ----------------- | ------------------------------------------------------- |
-| `REDIS_USERNAME`  | Username for authorization.                             |
-| `REDIS_PASSWORD`  | Password for connection.                                |
-
-Variables can be defined in the `.env` file in the project root or system.
-Variable values must be obtained in the personal account on the page https://www.outenemy.ru/se/
 
 ## Examples
 
-Ready-made scripts are located in the [`examples`](examples) directory. To run an example:
+Ready-made scripts are located in the [`examples`](https://github.com/rootfabric/secontrol/tree/main/examples/examples_direct_connect) directory.

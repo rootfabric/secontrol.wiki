@@ -19,6 +19,10 @@ See → [How it works](about)
 See → [Quick Start](en-Quick-Start)
 
 
+### 🧩 Working Locally
+See → [Running Locally](en-Running-Locally)
+
+
 ![big_enginer](big_enginer.png)
 ---
 
