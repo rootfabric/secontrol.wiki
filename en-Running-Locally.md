@@ -2,8 +2,18 @@
 
 You will need the library to work:
 
+If you need changes that are already in the Git repository but have not yet been published to PyPI, install the library directly from GitHub:
+
 ```bash
-pip install secontrol
+pip install git+https://github.com/rootfabric/secontrol.git
+```
+
+For local development, clone the repository and install it in editable mode so your local code changes are used immediately:
+
+```bash
+git clone https://github.com/rootfabric/secontrol.git
+cd secontrol
+pip install -e .
 ```
 
 ### Environment variables

@@ -2,8 +2,17 @@
 
 Потребуется библиотека для работы:
 
+
 ```bash
-pip install secontrol
+pip install git+https://github.com/rootfabric/secontrol.git
+```
+
+Для локальной разработки склонируйте репозиторий и установите библиотеку в режиме editable, чтобы локальные изменения кода сразу подхватывались:
+
+```bash
+git clone https://github.com/rootfabric/secontrol.git
+cd secontrol
+pip install -e .
 ```
 
 ### Переменные окружения
